@@ -1,0 +1,14 @@
+{
+  "name": "cloudwebsitehost",
+  "version": "1.0.0",
+  "description": "Static Website Hosting System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "express": "^4.21.2",
+    "multer": "^2.0.2"
+  }
+}

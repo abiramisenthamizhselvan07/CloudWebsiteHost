@@ -1,1 +1,58 @@
-<h1>CloudWebsiteHost</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CloudWebsiteHost - Website Hosting</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <h2>☁ CloudWebsiteHost</h2>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#upload">Upload</a>
+      <a href="#dashboard">Dashboard</a>
+    </div>
+  </nav>
+
+  <header id="home">
+    <h1>Static Website Hosting System</h1>
+    <p>Upload, deploy and manage your websites easily.</p>
+    <a href="#upload" class="btn">Get Started</a>
+  </header>
+
+  <section id="features">
+    <h2>Our Features</h2>
+    <div class="cards">
+      <div class="card"><h3>📁 Easy Upload</h3><p>Upload your website ZIP files.</p></div>
+      <div class="card"><h3>🚀 Fast Hosting</h3><p>Deploy your static website quickly.</p></div>
+      <div class="card"><h3>🔗 Live URL</h3><p>Get a unique website URL.</p></div>
+      <div class="card"><h3>📊 Dashboard</h3><p>Manage your hosted websites.</p></div>
+    </div>
+  </section>
+
+  <section id="upload">
+    <h2>Upload Your Website</h2>
+    <form id="uploadForm" class="box">
+      <p>Select your website ZIP file</p>
+      <input type="file" name="website" accept=".zip" required>
+      <button type="submit" class="btn">Upload Website</button>
+      <p id="message"></p>
+    </form>
+  </section>
+
+  <section id="dashboard">
+    <h2>Hosted Websites</h2>
+    <div id="siteList" class="cards"></div>
+  </section>
+
+  <footer>
+    <p>© 2026 CloudWebsiteHost. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
